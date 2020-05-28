@@ -22,6 +22,7 @@ There are two ways to run check_format:
  - you are not sure of the format of your file(s)
  - you are checking multiple files in different formats
 
+## Special options
 
 ### Incorrect SNP threshold
 
