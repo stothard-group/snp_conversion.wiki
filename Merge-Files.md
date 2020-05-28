@@ -5,7 +5,7 @@ The merge_files tool will merge multiple SNP panel files. **Note that all input 
 ```
 usage: snp_conversion merge_files [-h] [--input-dir INPUT_DIR]
                                   [--file-list FILE_LIST]
-                                  [--input-format {TOP,FWD,AB,LONG,DESIGN,PLUS,mixed,AFFY}]
+                                  [--input-format {TOP,FWD,AB,LONG,DESIGN,PLUS,AFFY}]
                                   --output OUTPUT
 ```
 Required options: `--output`
