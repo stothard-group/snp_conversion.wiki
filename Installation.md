@@ -25,6 +25,18 @@ run snp_conversion with:
 
 `./snp_conversion`
 
+If you would like to test the snp_conversion program with an array of sample commands, cd into the `test/` directory and execute:
+```
+chmod u+x test_script.sh
+./test_script.sh
+```
+
+This will run 12 test commands and output files to the directory `test/test_output/`. It will then compare the results with pre-computed files in `test/sample_output/`. If the test is successful, all output files will be compared with the result
+
+`No differences found`. 
+
+For more information on the sample commands, see [Sample Commands](https://github.com/stothard-group/snp_conversion/wiki/Sample-Commands)
+
 ## Required Dependencies
 
 snp_conversion requires the following non-standard
