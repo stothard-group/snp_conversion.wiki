@@ -28,6 +28,14 @@ There are two ways to run check_format:
 
 By default, 95% of markers in these input files must be correct for the script to make a prediction. However, this value can be changed by editing the variable `minimum_correct_snp_fraction` at the top of `lib/check_format.py`.
 
+## Input files
+
+For information on input files, see the [Input Files](https://github.com/stothard-group/snp_conversion/wiki/Input-Files) page.
+
+## Genotype Conversion Files
+
+The check_format tool requires genotype conversion file information to be specified with the `--conversion`, `--species`, and `--assembly` options. See [Genotype Conversion Files](https://github.com/stothard-group/snp_conversion/wiki/Genotype-Conversion-Files) for information.
+
 ## Program Output
 
 When the `check_format` utility is run on a file, the main output is one of the 
