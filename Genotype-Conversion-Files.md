@@ -12,6 +12,7 @@ repository at
 https://github.com/stothard-group/genotype_conversion_file_builder
 
 **To get a list of available species and assembly names:**
+
 `./snp_conversion conversion_list [--conversion]`
 
 The `--conversion` value is optional (default: variant_position_files)
