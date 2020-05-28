@@ -47,7 +47,7 @@ Convert an Illumina matrix file in Top format to a Long format file without spec
 
 ```
 python ../snp_conversion convert_file --input-dir input_files/conversion \
---file-list 50kv3_mTOP_14June2019.txt --input-format TOP  \
+--file-list 50kv3_mTOP_14June2019.txt --input-format TOP \
 --output-format LONG --assembly UMD3_1_chromosomes --species bos_taurus \
 > test_output/convert_top_to_long_output.txt
 ```
