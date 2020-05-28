@@ -1,5 +1,3 @@
-# Additional Output Files
-
 ## Creating a summary
 
 The `--summary` flag can be used to create a summary of any Illumina or 
