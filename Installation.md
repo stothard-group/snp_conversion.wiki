@@ -1,5 +1,3 @@
-# Installation
-
 ## System Requirements
 
 snp_conversion was developed and tested with Python version 3.6.3. It is not compatible with Python2. Python 3 must be
