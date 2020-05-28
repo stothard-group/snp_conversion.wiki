@@ -43,7 +43,7 @@ The vcf_generator will create a VCF format file with the following metadata:
 ```
 1. Date (format: YearMonthDay)
 2. Reference assembly name specified by `--assembly`
-3. Parameters suppled to the vcf_generator by the user
+3. Parameters supplied to the vcf_generator by the user
 
 ### Main Data Fields
 
