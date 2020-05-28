@@ -1,4 +1,4 @@
-# Home
-# Installation
-# Tools
-## Format Checking
+Home
+Installation
+Tools
+Format Checking
