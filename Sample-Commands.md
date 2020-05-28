@@ -55,7 +55,8 @@ python ../snp_conversion convert_file --input-dir input_files/conversion \
 Convert a list of files of unknown or mixed formats to Forward format, specifying the output suffix 'FORWARD'
 
 ```
-python ../snp_conversion convert_file --input-dir input_files/conversion --file-list 50kv3_Long_14June2019.txt,50kv3_mTOP_14June2019.txt --output-format FWD \
+python ../snp_conversion convert_file --input-dir input_files/conversion \
+--file-list 50kv3_Long_14June2019.txt,50kv3_mTOP_14June2019.txt --output-format FWD \
 --output-name FORWARD --assembly UMD3_1_chromosomes --species bos_taurus \
 > test_output/convert_mixed_to_forward_output.txt
 ```
