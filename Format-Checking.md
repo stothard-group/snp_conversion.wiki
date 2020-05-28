@@ -1,6 +1,6 @@
 # Checking the format of a SNP panel file
 
-The check_format tool can be used to check the file format of multiple. An input directory may be specified (otherwise, this is the current working directory), and one or more files may be given.
+The check_format tool can be used to check the file format of multiple input files. An input directory may be specified (otherwise, this is the current working directory), and one or more files may be given.
 
 ```
 usage: snp_conversion check_format [-h] [--input-dir INPUT_DIR]
