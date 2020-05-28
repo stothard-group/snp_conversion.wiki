@@ -1,5 +1,3 @@
-# Input File Formatting
-
 In general, this program accepts files of Illumina matrix, Illumina Long, and Affymetrix formats. See files in [test/input_data/](https://github.com/stothard-group/snp_conversion/tree/master/test/input_files) for examples of each format and the subsection [Input File Types](#input-file-types) for more information.
 
 ## File Conversion
