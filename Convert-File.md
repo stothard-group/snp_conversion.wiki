@@ -17,6 +17,18 @@ Required options: --output-format, --assembly, --species
 
 ## Input files
 
+For file conversion, the file type combinations are restricted to the following:
+
+|  Input File | Output File  |
+|---|---|
+| Illumina Top, Forward, Design, Plus, Long | Illumina Top, Forward, Design, Plus, Long, **AB**  |
+| Affymetrix native*, Affymetrix Plus  | Affymetrix Plus, Affymetrix native* |
+
+*Equivalent to Illumina TOP format
+
+**Note that AB format is not a valid input format for file conversion, as there 
+is not enough information in the AB file to support conversion**
+
 For information on input files, see the [Input Files](https://github.com/stothard-group/snp_conversion/wiki/Input-Files) page.
 
 ## Genotype Conversion Files
