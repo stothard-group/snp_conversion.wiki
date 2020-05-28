@@ -137,8 +137,7 @@ file is homozygous (either ref or alt) (percentage of discordant)
 file contains alleles that are neither ref nor alt (percentage of discordant)
 
 ---
-\***
-A note on heterozygous concordance calculations
+##### A note on heterozygous concordance calculations
 
 Sometimes heterozygous alleles appear "backwards" in the SNP panel compared to 
 the VCF file, where the alternate allele is listed first. This program considers
