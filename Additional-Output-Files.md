@@ -1,7 +1,7 @@
 ## Creating a summary
 
 The `--summary` flag can be used to create a summary of any Illumina or 
-Affymetrix format file when running `check_format` or `convert_file` utilities.
+Affymetrix format file when running `check_format` or `convert_file` tools.
  
 For each sample, the summary file reports
  - Total number of variants
