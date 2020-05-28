@@ -42,4 +42,4 @@ parameter `--output-name`, and by default is "output".
 
 ## Additional Output Files
 
-Summary files and PLINK flat files (PED and MAP) can be generated using check_format with the `-s, --summary` and `--plink` options, respectively. For more information on these files, see [Additional Output Files](https://github.com/stothard-group/snp_conversion/wiki/Additional-Output-Files).
+Summary files and PLINK flat files (PED and MAP) can be generated using convert_file with the `-s, --summary` and `--plink` options, respectively. For more information on these files, see [Additional Output Files](https://github.com/stothard-group/snp_conversion/wiki/Additional-Output-Files).
