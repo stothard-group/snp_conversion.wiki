@@ -1,3 +1,3 @@
 # [Home](https://github.com/stothard-group/snp_conversion/wiki)
-# Installation
+# [Installation](https://github.com/stothard-group/snp_conversion/wiki/installation)
 # Format Checking
