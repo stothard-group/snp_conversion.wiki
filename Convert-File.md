@@ -22,3 +22,24 @@ For information on input files, see the [Input Files](https://github.com/stothar
 ## Genotype Conversion Files
 
 The convert_file tool requires genotype conversion file information to be specified with the `--conversion`, `--species`, and `--assembly` options. See [Genotype Conversion Files](https://github.com/stothard-group/snp_conversion/wiki/Genotype-Conversion-Files) for information.
+
+## Program Output
+The `convert_file` utility perform format checking on both the original and 
+converted file, and thus will report the following messaging, as well as a 
+message indicating successful conversion:
+
+- "File [filename] is correctly formatted in [format] format"
+- "File [filename] may be in [format] format with [x] inconsistent SNPs"
+- "File type for [filename] could not be determined: too many SNPs with 
+inconsistent formatting"
+- "File [filename] was converted properly"
+
+The utility will not convert a file that has inconsistent file formatting.
+
+The utility creates a converted file with the name 
+`[file_basename].[output suffix].txt`. The output suffix is specified by the 
+parameter `--output-name`, and by default is "output". 
+
+## Additional Output Files
+
+Summary files and PLINK flat files (PED and MAP) can be generated using check_format with the `-s, --summary` and `--plink` options, respectively. For more information on these files, see [Additional Output Files](https://github.com/stothard-group/snp_conversion/wiki/Additional-Output-Files).
