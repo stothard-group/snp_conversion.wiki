@@ -1,26 +1,5 @@
 In general, this program accepts files of Illumina matrix, Illumina Long, and Affymetrix formats. See files in [test/input_data/](https://github.com/stothard-group/snp_conversion/tree/master/test/input_files) for examples of each format and the subsection [Input File Types](#input-file-types) for more information.
 
-## File Conversion
-
-For file conversion, the file type combinations are restricted to the following:
-
-|  Input File | Output File  |
-|---|---|
-| Illumina Top, Forward, Design, Plus, Long | Illumina Top, Forward, Design, Plus, Long, **AB**  |
-| Affymetrix native*, Affymetrix Plus  | Affymetrix Plus, Affymetrix native* |
-
-*Equivalent to Illumina TOP format
-
-**Note that AB format is not a valid input format for file conversion, as there 
-is not enough information in the AB file to support conversion**
-
-## Merge Files
-
-**All input for the `merge_files` utility must be of the same file type. The 
-merge_files utility does not check that this is the case, so the onus is on the 
-user to use check_format, and ensure that only files of the same format are 
-merged.**
-
 ## Internal File Formatting
 
 ### Illumina matrix and long formats
