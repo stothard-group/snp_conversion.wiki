@@ -48,3 +48,7 @@ If the file type is specified using the parameter `--input-format` and is not
 
 | Sample | Name | User Input | Conversion Key |
 |-------|-----|------|--------|
+
+## Additional Output Files
+
+Summary files and PLINK flat files (PED and MAP) can be generated using check_format with the `-s, --summary` and `--plink` options, respectively. For more information on these files, see [Additional Output Files](https://github.com/stothard-group/snp_conversion/wiki/Additional-Output-Files).
