@@ -27,3 +27,24 @@ There are two ways to run check_format:
 ### Incorrect SNP threshold
 
 By default, 95% of markers in these input files must be correct for the script to make a prediction. However, this value can be changed by editing the variable `minimum_correct_snp_fraction` at the top of `lib/check_format.py`.
+
+## Program Output
+
+When the `check_format` utility is run on a file, the main output is one of the 
+following statements:
+
+- "File [filename] is correctly formatted in [format] format"
+- "File [filename] may be in [format] format with [x] inconsistent SNPs"
+- "File type for [filename] could not be determined: too many SNPs with 
+inconsistent formatting"
+
+Failure to determine the file format occurs when there are fewer correct SNPs 
+than the minimum correct SNP fraction (default: 0.95) as described 
+[above](#incorrect-snp-threshold). 
+
+If the file type is specified using the parameter `--input-format` and is not 
+"mixed", inconsistent positions are printed to an output file called 
+`[file_basename]-[timestamp].log`. This file contains a table with the structure
+
+| Sample | Name | User Input | Conversion Key |
+|-------|-----|------|--------|
