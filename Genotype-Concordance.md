@@ -45,6 +45,50 @@ SNP panel file.
 
 The genotype_concordance tool requires genotype conversion file information to be specified with the `--conversion`, `--species`, and `--assembly` options. See [Genotype Conversion Files](https://github.com/stothard-group/snp_conversion/wiki/Genotype-Conversion-Files) for information.
 
+## Options
+
+```
+  --snp-panel SNP_PANEL
+                        Name or path to the SNP panel file. Can be any
+                        Illumina or Affymetrix format
+  --panel-type {TOP,FWD,AB,PLUS,DESIGN,LONG,AFFY}
+                        Type of panel file: 'TOP', 'FWD', 'AB', 'PLUS',
+                        'DESIGN', 'LONG', 'AFFY'
+  --vcf VCF             Name or path to the VCF file
+  --conversion CONVERSION
+                        Directory containing genotype conversion key files
+                        (default directory: variant_position_files)
+  --assembly ASSEMBLY   Assembly name (use conversion_list tool for all
+                        available choices)
+  --species SPECIES     Species name (use conversion_list tool for all
+                        available choices)
+  --filter-vcf          [Optional] Use this flag to specify that the VCF file
+                        should be filtered on QUAL and/or FILTER values. Must
+                        be used in conjunction with --qual and/or --filter
+                        parameters
+  --qual QUAL           [Optional] Only perform concordance analysis using
+                        variants with QUAL scores higher than this value. Must
+                        be used in conjunction with the --filter-vcf flag
+  --filter FILTER       [Optional] Only perform concordance analysis using
+                        variants with these value(s) in the FILTER field. Can
+                        be a single value or a comma-separated list. Must be
+                        used in conjunction with --filter-vcf flag
+  --output OUTPUT       [Optional] Output prefix to append to
+                        '_metastatistics.txt' and '_statistics.txt' files
+                        (default: 'concordance')
+  --output-type {basic,tabular,pretty}
+                        [Optional] Type of output for statistics file: basic
+                        (tsv, stats only), tabular (tsv with extra info),
+                        pretty (nice formatting) (default: tabular)
+  -v, --verbose-logging
+                        [Optional] Write program steps and errors to a log
+                        file
+  --extract-discordant  [Optional] Write discordant positions to a file called
+                        [snp-panel]_discordant.txt
+  -t THREADS, --threads THREADS
+                        [Optional] Number of threads to use (default = 2)
+```
+
 ## Special Options
 ### Filtering
 
