@@ -14,6 +14,21 @@ Required options: `--output`
 
 For information on input files, see the [Input Files](https://github.com/stothard-group/snp_conversion/wiki/Input-Files) page.
 
+## Options
+```
+  --input-dir INPUT_DIR
+                        Directory containing input file(s) (default directory:
+                        current working directory)
+  --file-list FILE_LIST
+                        [Optional] Comma-separated list of files in the input
+                        directory to be converted (no whitespace)
+  --input-format {TOP,FWD,AB,LONG,DESIGN,PLUS,AFFY}
+                        Type of file(s) expected: 'TOP', 'FWD', 'AB', 'LONG',
+                        'DESIGN', 'PLUS', or 'AFFY'. 'mixed' may not be used
+                        when merging files.
+  --output OUTPUT       File name to write merged data
+```
+
 ## Program Output
 
 The `merge_files` tool creates an output file with the merged data. As 
