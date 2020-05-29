@@ -64,8 +64,10 @@ The convert_file tool requires genotype conversion file information to be specif
   --conversion CONVERSION
                         Directory containing genotype conversion key files
                         (default directory: variant_position_files)
-  --assembly ASSEMBLY   Assembly name - see README for full list of choices
-  --species SPECIES     Species name (see README for all available choices)
+  --assembly ASSEMBLY   Assembly name - use conversion_list tool for full list
+                        of choices
+  --species SPECIES     Species name (use conversion_list tool for all
+                        available choices)
   -s, --summary         Summarize converted SNP file in *_summary.txt file
   --tabular             Output summary file in tabular format (default: False)
   -v, --verbose-logging
