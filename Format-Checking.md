@@ -40,8 +40,10 @@ There are two ways to run check_format:
   --conversion CONVERSION
                         Directory containing genotype conversion key files
                         (default directory: variant_position_files)
-  --assembly ASSEMBLY   Assembly name (see README for all available choices)
-  --species SPECIES     Species name (see README for all available choices)
+  --assembly ASSEMBLY   Assembly name (use conversion_list tool for all
+                        available choices)
+  --species SPECIES     Species name (use conversion_list tool for all
+                        available choices)
   -v, --verbose-logging
                         [Optional] Write progress messages to an output
                         *-[timestamp].log file
@@ -49,6 +51,7 @@ There are two ways to run check_format:
   --tabular             Output summary file in tabular format (default: False)
   --plink               Creates PLINK flat files (PED and MAP) (default:
                         False)
+
 ```
 
 ## Special options
