@@ -22,6 +22,35 @@ There are two ways to run check_format:
  - you are not sure of the format of your file(s)
  - you are checking multiple files in different formats
 
+## Options
+
+```
+  --input-dir INPUT_DIR
+                        Directory containing input file(s) (default directory:
+                        current working directory)
+  --file-list FILE_LIST
+                        [Optional] Comma-separated list of input files in the
+                        input directory
+  --input-format {TOP,FWD,AB,LONG,DESIGN,PLUS,AFFY,AFFY-PLUS,mixed}
+                        Type of file(s) expected: 'TOP', 'FWD', 'AB', 'LONG',
+                        'DESIGN', 'PLUS', 'AFFY', AFFY-PLUS, or (default)
+                        'mixed'
+  --get-snp-panel       [Optional] Display the selected genotype conversion
+                        key file
+  --conversion CONVERSION
+                        Directory containing genotype conversion key files
+                        (default directory: variant_position_files)
+  --assembly ASSEMBLY   Assembly name (see README for all available choices)
+  --species SPECIES     Species name (see README for all available choices)
+  -v, --verbose-logging
+                        [Optional] Write progress messages to an output
+                        *-[timestamp].log file
+  -s, --summary         Summarize converted SNP file in *_summary.txt file
+  --tabular             Output summary file in tabular format (default: False)
+  --plink               Creates PLINK flat files (PED and MAP) (default:
+                        False)
+```
+
 ## Special options
 
 ### Incorrect SNP threshold
