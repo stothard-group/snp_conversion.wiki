@@ -17,8 +17,25 @@ https://github.com/stothard-group/genotype_conversion_file_builder
 
 The `--conversion` value is optional (default: variant_position_files)
  
+## Sample Output
+
+An example output of the above command is shown:
+```
+Available species and assembly names:
+ - bos_taurus
+    - ARS-UCD1_2_Btau5_0_1Y
+    - UMD3_1_chromosomes
+ - sus_scrofa
+    - USMARCv1_0
+    - sscrofa10_2
+    - sscrofa11_1
+```
+
+## Specifying species and assembly in snp_conversion tools
+
  The assembly name and species must therefore be specified when running 
-`check_format` and `convert_file` utilities using the `--assembly` and 
+`check_format`, `convert_file`, `genotype_concordance`, and `vcf_generator` 
+using the `--assembly` and 
 `--species` options, respectively. The filename for all variant files will have 
 the structure `[panel name].[assembly].[conversion|position].csv[.gz]`. SNP 
 conversion utilities will detect the matching or best-matching variant file. 
