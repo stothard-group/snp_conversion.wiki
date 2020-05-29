@@ -35,6 +35,45 @@ For information on input files, see the [Input Files](https://github.com/stothar
 
 The convert_file tool requires genotype conversion file information to be specified with the `--conversion`, `--species`, and `--assembly` options. See [Genotype Conversion Files](https://github.com/stothard-group/snp_conversion/wiki/Genotype-Conversion-Files) for information.
 
+## Options
+```
+  --input-dir INPUT_DIR
+                        Directory containing input file(s) (default directory:
+                        current working directory)
+  --file-list FILE_LIST
+                        [Optional] Comma-separated list of files in the input
+                        directory to be converted (no whitespace)
+  --input-format {TOP,FWD,AB,LONG,DESIGN,PLUS,mixed,AFFY}
+                        Type of file(s) expected: 'TOP', 'FWD', 'AB', 'LONG',
+                        'DESIGN', 'PLUS', 'mixed', or 'AFFY'. 'mixed' may not
+                        be used when merging files.
+  --output-format {TOP,FWD,AB,PLUS,DESIGN,LONG,AFFY-PLUS}
+                        Type of file(s) to be created: 'TOP', 'FWD', 'AB',
+                        'PLUS', 'DESIGN', 'LONG', 'AFFY-PLUS'. Only one type
+                        of output can be specified at a time. PLUS converts
+                        the data to the forward strand of the reference
+                        genome. LONG refers to the long-format Illumina
+                        file.AFFY-PLUS refers to an Affymetrix-format file
+                        with PLUS alleles instead of the native Affymetrix
+                        (FWD) format
+  --output-name OUTPUT_NAME
+                        Output file designation. File will be named
+                        [input_file].[output_name].txt (default = output)
+  -t THREADS, --threads THREADS
+                        [Optional] Number of threads to use (default = 2)
+  --conversion CONVERSION
+                        Directory containing genotype conversion key files
+                        (default directory: variant_position_files)
+  --assembly ASSEMBLY   Assembly name - see README for full list of choices
+  --species SPECIES     Species name (see README for all available choices)
+  -s, --summary         Summarize converted SNP file in *_summary.txt file
+  --tabular             Output summary file in tabular format (default: False)
+  -v, --verbose-logging
+                        [Optional] Write output to both STDOUT and log file
+  --plink               Creates PLINK flat files (PED and MAP) (default:
+                        False)
+```
+
 ## Program Output
 The `convert_file` utility perform format checking on both the original and 
 converted file, and thus will report the following messaging, as well as a 
