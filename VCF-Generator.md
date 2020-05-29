@@ -29,6 +29,34 @@ both cases, the genotype in the VCF file will be listed as `./.`.
 
 The vcf_generator tool requires genotype conversion file information to be specified with the `--conversion`, `--species`, and `--assembly` options. See [Genotype Conversion Files](https://github.com/stothard-group/snp_conversion/wiki/Genotype-Conversion-Files) for information.
 
+## Options
+
+```
+  --snp-panel SNP_PANEL
+                        Name or path to the SNP panel file. Can be any
+                        Illumina or Affymetrix format
+  --panel-type {TOP,FWD,AB,DESIGN,LONG,PLUS,AFFY}
+                        Type of panel file: 'TOP', 'FWD', 'AB', 'PLUS',
+                        'DESIGN', 'LONG', 'AFFY'
+  -v, --verbose-logging
+                        [Optional] Write output to both STDOUT and log file
+  --conversion CONVERSION
+                        Directory containing genotype conversion key files
+                        (default = variant_position_files)
+  --assembly ASSEMBLY   Assembly name which must be included in genotype
+                        conversion file name
+  --species {bos_taurus,sus_scrofa}
+                        Organism name
+  --output OUTPUT       Full output file name to store VCF results (default:
+                        [input basename].vcf
+  -t THREADS, --threads THREADS
+                        [Optional] Number of threads to use if conversion to
+                        PLUS format is required (default = 2)
+  -c, --compress        Compress VCF output file with gzip (not bgzip)
+  --discard-snp         Set ID field values to '.' (default: ID field contains
+                        SNP marker names)
+
+```
 
 ## Program Output
 
