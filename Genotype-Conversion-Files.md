@@ -37,8 +37,11 @@ Available species and assembly names:
 `check_format`, `convert_file`, `genotype_concordance`, and `vcf_generator` 
 using the `--assembly` and 
 `--species` options, respectively. The filename for all variant files will have 
-the structure `[panel name].[assembly].[conversion|position].csv[.gz]`. SNP 
-conversion utilities will detect the matching or best-matching variant file. 
+the structure 
+
+`[panel name].[assembly].[conversion|position].csv[.gz]`.
+
+SNP conversion tools will detect the matching or best-matching variant file. 
 Ideally, the user input file will contain all the markers present in a single 
 variant file, and this file will be selected for conversion. If there is not an 
 exact match between the user input markers and those in the variant file, SNP 
