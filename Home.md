@@ -11,4 +11,12 @@ snp_conversion is a collection of tools for working with genotype data from Illu
 * Assess concordance of genotype data in the panel file with that of a user-specified VCF file
 * Generate a VCF file from a SNP panel file
 
+There are five main tools within snp_conversion:
+1. [check_format](https://github.com/stothard-group/snp_conversion/wiki/Format-Checking)
+2. [convert_file](https://github.com/stothard-group/snp_conversion/wiki/File-Conversion)
+3. [merge_files](https://github.com/stothard-group/snp_conversion/wiki/Merge-Files)
+4. [genotype_concordance](https://github.com/stothard-group/snp_conversion/wiki/Genotype-Concordance)
+5. [vcf_generator](https://github.com/stothard-group/snp_conversion/wiki/VCF-Generator)
+
+See the [Quick Start Guide](https://github.com/stothard-group/snp_conversion/wiki/Quick-Start) to get started using the snp_conversion tools with a test dataset.
 
