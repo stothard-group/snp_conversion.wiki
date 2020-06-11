@@ -15,7 +15,7 @@ package installer for python](https://pypi.org/project/pip/).
 Download the program from GitHub or clone it into your directory. To download
 all dependencies, install the snp_convserion wheel with
 
-`pip3 install dist/SNP_Conversion-2.0-py3-none-any.whl`
+`pip3 install dist/snp_conversion_ekherman-2.0-py3-none-any.whl`
 
 Use the `--user` flag for a local install.
 
@@ -46,6 +46,7 @@ libraries:
  - numpy
  - toolz
  - scikit-allel
+ - dask (scikit-allel dependency)
 
 Non-standard libraries can be installed with pip3:
 
