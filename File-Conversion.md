@@ -22,7 +22,7 @@ For file conversion, the file type combinations are restricted to the following:
 |  Input File | Output File  |
 |---|---|
 | Illumina Top, Forward, Design, Plus, Long | Illumina Top, Forward, Design, Plus, Long, **AB**  |
-| Affymetrix native*, Affymetrix Plus  | Affymetrix Plus, Affymetrix native* |
+| Affymetrix native* | Affymetrix Plus |
 
 *Equivalent to Illumina TOP format
 
