@@ -3,7 +3,7 @@ Make sure that you have installed the required python libraries listed in the
 INSTALL file.
 
 1. Download the program using git clone: 
-`git clone https://github.com/stothard-group/snp_conversion_2.git`
+`git clone https://github.com/stothard-group/snp_conversion.git`
 2. Create a directory to store the conversion files. By default, the program 
 looks for these in the directory `variant_position_files`, however this can be 
 changed with the ``--conversion`` option.
@@ -24,3 +24,6 @@ print the following results to the screen:
 ```
 File 50kv3_mTOP_14June2019.txt is correctly formatted in Illumina TOP format
 ```
+
+A more extensive test of all tools can be performed by following the 
+[Installation instructions](https://github.com/stothard-group/snp_conversion/wiki/Installation).
