@@ -41,11 +41,11 @@ the structure
 
 `[panel name].[assembly].[conversion|position].csv[.gz]`.
 
-SNP conversion tools will detect the matching or best-matching variant file(s). 
+snp_conversion tools will detect the matching or best-matching variant file(s). 
 Ideally, the user input file will contain all the markers present in a single 
 variant file, and this file will be selected for conversion. If there is not an 
-exact match between the user input markers and those in the variant file, SNP 
-conversion utilities will select the file that contains all matching markers, 
+exact match between the user input markers and those in the variant file, the 
+program will select the file that contains all matching markers, 
 with the fewest additional ones. If there are markers in the user input file 
 that are not found in the best-matching variant file, snp_conversion will 
 select the smallest variant file(s) that contain all or most of these markers, 
