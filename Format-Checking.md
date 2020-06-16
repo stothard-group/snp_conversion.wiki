@@ -58,7 +58,7 @@ There are two ways to run check_format:
 
 ### Incorrect SNP threshold
 
-By default, 95% of markers in these input files must be correct for the script to make a prediction. However, this value can be changed by editing the variable `minimum_correct_snp_fraction` at the top of `lib/check_format.py`.
+By default, 95% of markers in these input files must be correct for the program to make a prediction. However, this value can be changed by editing the variable `minimum_correct_snp_fraction` at the top of `lib/check_format.py`.
 
 ## Input files
 
