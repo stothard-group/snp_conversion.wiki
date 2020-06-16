@@ -32,7 +32,7 @@ file.
 
 ## Input file types
 
-See [DNA strand designations](docs/dna_strand_designations.pdf) for an in-depth 
+See [DNA strand designations](https://github.com/stothard-group/snp_conversion/blob/master/docs/dna_strand_designations.pdf) for an in-depth 
 explanation of the Illumina Forward, Top, AB, and Design formats as they relate 
 to the genome.
 
